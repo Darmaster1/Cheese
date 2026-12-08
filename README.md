@@ -23,6 +23,4 @@ Open the local URL printed by Vite in your terminal.
 | `npm run build` | Type-check and create a production build in `dist/` |
 | `npm run preview` | Preview the production build locally |
 
-## Deploying to Netlify
 
-The included `netlify.toml` configures Netlify to run `npm run build` and publish `dist/`. Connect this repository to Netlify to deploy it; subsequent pushes to the connected branch will trigger new deployments.
